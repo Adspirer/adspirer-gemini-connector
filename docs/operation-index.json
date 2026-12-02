@@ -1,0 +1,6890 @@
+{
+ "server": "https://mcp.adspirer.com/ads-gemini",
+ "source": "tools/list of the live server",
+ "generated_on": "2026-12-02",
+ "totals": {
+  "tools": 738,
+  "read": 347,
+  "write": 391,
+  "destructive": 196,
+  "confirm_required": 225
+ },
+ "by_platform": {
+  "amazon_ads": {
+   "read": 68,
+   "write": 74
+  },
+  "chatgpt_ads": {
+   "read": 19,
+   "write": 29
+  },
+  "general": {
+   "read": 8,
+   "write": 1
+  },
+  "google_ads": {
+   "read": 63,
+   "write": 112
+  },
+  "google_analytics": {
+   "read": 4,
+   "write": 2
+  },
+  "google_search_console": {
+   "read": 5,
+   "write": 3
+  },
+  "google_tag_manager": {
+   "read": 3,
+   "write": 3
+  },
+  "linkedin_ads": {
+   "read": 23,
+   "write": 34
+  },
+  "meta_ads": {
+   "read": 40,
+   "write": 21
+  },
+  "microsoft_advertising": {
+   "read": 36,
+   "write": 53
+  },
+  "monitoring": {
+   "read": 5,
+   "write": 9
+  },
+  "tiktok_ads": {
+   "read": 22,
+   "write": 16
+  },
+  "walmart_connect": {
+   "read": 51,
+   "write": 34
+  }
+ },
+ "operations": [
+  {
+   "name": "activate_ad_accounts",
+   "platform": "general",
+   "access": "write",
+   "destructive": true,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "add_ad_group_audiences",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_amazon_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_amazon_negative_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_amazon_negative_product_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_amazon_product_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_amazon_sb_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_amazon_sb_negative_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_amazon_sb_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_amazon_sb_themes",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_amazon_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_app_ad_asset",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_asset_group_listing_filter",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_business_name_asset",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_call_asset",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_callout_extensions",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_campaign_label",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_campaign_proximity",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_chatgpt_custom_audience_members",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_demandgen_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_demandgen_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_display_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_display_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_display_audiences",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_display_keywords",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_display_placements",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_display_topics",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_keywords",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_linkedin_campaign_to_group",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_linkedin_carousel_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_linkedin_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_linkedin_text_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_linkedin_video_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_meta_ad",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_meta_ad_set",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_meta_catalog_ad",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_meta_catalog_ad_set",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_negative_keywords",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_negative_keywords_to_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_negative_keywords_to_list",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_placement_exclusions",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_pmax_asset_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_pmax_asset_group_asset",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_pmax_asset_group_image",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_pmax_audience_signal",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_pmax_campaign_logo",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_pmax_search_themes",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_product_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_search_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_search_campaign_image",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_shopping_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "add_shopping_product_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_sitelinks",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_structured_snippets",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_tiktok_ad",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "add_tiktok_ad_group",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_create_ad_extensions",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_create_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_create_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_create_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_create_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_delete_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_delete_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_delete_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_delete_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_query_ad_extensions",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "amazon_api_query_ad_groups",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "amazon_api_query_ads",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "amazon_api_query_campaigns",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "amazon_api_query_targets",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "amazon_api_update_ad_extensions",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_update_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_update_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_update_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "amazon_api_update_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "analyze_amazon_asin_reviews",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_amazon_competitor_ad_presence",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_amazon_placements",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_amazon_targeting",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_amazon_wasted_spend",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_linkedin_creative_performance",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_linkedin_wasted_spend",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_meta_ad_performance",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_meta_audiences",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_meta_catalog_performance",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_meta_wasted_spend",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_ad_extensions",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_conversion_goals",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_dsa_targets",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_impression_share",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_quality_score",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_search_terms",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_share_of_voice",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_microsoft_wasted_spend",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_pmax_search_categories",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_pmax_search_terms",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_search_terms",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_tiktok_geo_performance",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_tiktok_wasted_spend",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "analyze_wasted_spend",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "apply_microsoft_offline_conversions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "archive_chatgpt_ad",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "archive_chatgpt_ad_group",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "archive_chatgpt_campaign",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "archive_chatgpt_custom_audience",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "archive_linkedin_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "associate_amazon_budget_rule",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "associate_linkedin_conversion",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "associate_microsoft_ad_extensions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "associate_microsoft_negative_keyword_list",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "attach_amazon_sp_video",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "attach_amazon_sp_video_asset",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "attach_negative_keyword_list_to_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "attach_walmart_video",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "audit_conversion_tracking",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "batch_create_linkedin_campaign_groups",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "batch_delete_linkedin_campaigns",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "batch_update_linkedin_campaigns",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "batch_update_linkedin_creatives",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "browse_meta_targeting",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "bulk_update_ad_group_status",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "bulk_update_ad_status",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "bulk_update_campaign_status",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "bulk_update_keyword_status",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "cancel_chatgpt_custom_audience_operation",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "cancel_walmart_review",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "chatgpt_geo_lookup",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "check_amazon_product_eligibility",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "clone_linkedin_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "compare_amazon_asin_vs_competitor",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "compare_meta_catalog_product_sets",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "competitor_ads_research",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "complete_walmart_video_upload",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_amazon_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_amazon_budget_rule",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_amazon_portfolio",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_amazon_sb_ad",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_amazon_sb_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_amazon_sb_campaign",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_amazon_sd_campaign",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_amazon_sd_creative",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_amazon_sp_campaign",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_amazon_sp_video_ad",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_app_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_chatgpt_ad",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_chatgpt_ad_group",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_chatgpt_campaign",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_chatgpt_custom_audience",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_chatgpt_event_setting",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_chatgpt_pixel",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_conversion_action",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_demandgen_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_display_ad_group",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_display_campaign",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_display_itemset",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_display_itemset_association",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_label",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_linkedin_campaign_group",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_linkedin_carousel_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_linkedin_conversion",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_linkedin_image_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_linkedin_text_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_linkedin_video_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_meta_ad_from_existing_post",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_meta_carousel_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_meta_catalog_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_meta_dco_ad",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_meta_image_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_meta_product_set",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_meta_video_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_microsoft_ad_extensions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_ad_group_criterions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_ad_groups",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_ads",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_asset_groups",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_audiences",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_bid_strategies",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_budgets",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_microsoft_campaign",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_microsoft_campaign_criterions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_microsoft_conversion_goals",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_keywords",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_labels",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_negative_keyword_list",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_microsoft_uet_tags",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_monitor",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_negative_keyword_list",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_pmax_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_search_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_shopping_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_tiktok_video_campaign",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_walmart_ad_group",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_walmart_ad_item",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_walmart_brand_asset",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_walmart_campaign",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_walmart_keyword",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "create_walmart_negative_keyword",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "create_youtube_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_negative_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_product_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sb_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sb_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sb_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sb_negative_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sb_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sd_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sd_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sd_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_sd_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_amazon_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_linkedin_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_linkedin_campaign_group",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_linkedin_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_ad_extensions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_ad_group_criterions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_ad_groups",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_ads",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_asset_groups",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_audiences",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_bid_strategies",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_budgets",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_campaign_criterions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_campaigns",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_keywords",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_label_associations",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "delete_microsoft_labels",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_negative_keyword_lists",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_microsoft_negative_keywords",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_monitor",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_scheduled_task",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_tiktok_ad",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_tiktok_ad_group",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_tiktok_campaign",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_walmart_brand_asset",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_walmart_campaign",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "delete_walmart_video",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "detach_negative_keyword_list_from_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "detect_meta_catalog_waste",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "detect_meta_creative_fatigue",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "detect_tiktok_creative_fatigue",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "diagnose_funnel",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "diagnose_meta_catalog_funnel",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "discover_existing_assets",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "discover_linkedin_assets",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "discover_meta_assets",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "discover_microsoft_media",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "discover_tiktok_assets",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "display_ad_group_action",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "display_campaign_action",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "display_latest_report_date",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "display_stats",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "dissociate_microsoft_ad_extensions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "duplicate_meta_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "estimate_linkedin_audience_size",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "explain_linkedin_anomaly",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "explain_linkedin_objectives",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "explain_meta_anomaly",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "explain_performance_anomaly",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "explain_tiktok_anomaly",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "explain_tiktok_objective",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "extract_amazon_ad_copy_angles",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "find_amazon_keyword_cannibalization",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "find_amazon_negative_keyword_candidates",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "forecast_linkedin_campaign_supply",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "generate_linkedin_ad_creatives",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "generate_report_now",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_ad_creative",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_ad_group_audiences",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_ad_group_demographics",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_ad_group_device_bid_modifiers",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_ad_group_settings",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_ad_performance",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_ad_policy_violations",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_bid_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_brand_cross_marketplace",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_brand_funnel_trend",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_brand_metrics",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_brand_vs_category",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_budget_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_budget_rule",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_budget_usage",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_campaign_performance",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_combined_performance",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_keyword_organic_rank",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_keyword_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_moderation",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_product_performance",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_purchased_products",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_report",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_sb_bid_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_sb_campaign_insights",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_sb_headline_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_sb_keyword_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_sd_headline_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_sd_target_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_search_terms",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_seller_inventory",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_seller_returns",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_seller_sales",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_amazon_target_recommendations",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_asset_group_listing_filters",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_benchmark_context",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_business_profile",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_campaign_dates",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_campaign_frequency_caps",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_campaign_labels",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_campaign_performance",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_campaign_structure",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_campaign_targeting",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_campaign_tracking",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_change_history",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_ad",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_ad_group",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_campaign",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_conversion_insights",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_conversions_config",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_custom_audience",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_custom_audience_operation",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_insights",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_chatgpt_performance",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_connections_status",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_conversion_action_performance",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_demandgen_audiences",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_demandgen_channel_controls",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_display_ad_group_settings",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_display_audiences",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_display_demographics",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_display_frequency_caps",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_display_keywords",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_display_placements",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_display_topics",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_linkedin_audience_insights",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_linkedin_campaign_performance",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_linkedin_campaign_structure",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_linkedin_campaign_targeting",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_linkedin_engagement_metrics",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_linkedin_organizations",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_local_services_leads",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_merchant_center_links",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_ad_creatives",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_adset_performance",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_advertiser_identities",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_app_adsets",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_app_campaigns",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_app_creatives",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_app_summary",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_audience_insights",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_campaign_details",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_campaign_performance",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_lead_form_submissions",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_pixel_stats",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_meta_product_performance",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_ad_group_performance",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_ad_performance",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_audience_performance",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_campaign_performance",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_geographic_performance",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_keyword_performance",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_product_performance",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_report",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_search_terms",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_microsoft_uet_tag_auth_key",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_monitor_history",
+   "platform": "monitoring",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_negative_keyword_list",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_placement_performance",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_pmax_asset_groups",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_pmax_asset_performance",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_pmax_audience_signals",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_pmax_conversion_goals",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_pmax_search_themes",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_product_groups",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_reach_frequency",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_research_status",
+   "platform": "monitoring",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_shopping_settings",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_signal_briefing",
+   "platform": "monitoring",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_tiktok_ad_group_details",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_tiktok_ad_performance",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_tiktok_audience_insights",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_tiktok_campaign_details",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_tiktok_campaign_performance",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_tool_schema",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_usage_status",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_ad_group_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_ad_item_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_brand_asset",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_brand_asset_reviews",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_catalog_insights",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_display_campaign_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_display_creative_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_display_line_item_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_display_sku_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_display_tactic_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_item_alerts",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_item_recommendations",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_keyword_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_keyword_recommendations",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_out_of_budget",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_page_type_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_platform_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_review",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_search_term_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_search_trends",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "get_walmart_video_performance",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_analytics-create-ga4-property",
+   "platform": "google_analytics",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "google_analytics-create-key-event",
+   "platform": "google_analytics",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "google_analytics-list-account-options",
+   "platform": "google_analytics",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_analytics-list-property-options",
+   "platform": "google_analytics",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_analytics-run-report",
+   "platform": "google_analytics",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_analytics-run-report-in-ga4",
+   "platform": "google_analytics",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_search_console-compare-search-analytics",
+   "platform": "google_search_console",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_search_console-delete-sitemap",
+   "platform": "google_search_console",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "google_search_console-inspect-urls",
+   "platform": "google_search_console",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_search_console-list-sitemaps",
+   "platform": "google_search_console",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_search_console-list-sites",
+   "platform": "google_search_console",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_search_console-retrieve-site-performance-data",
+   "platform": "google_search_console",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_search_console-submit-sitemap",
+   "platform": "google_search_console",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "google_search_console-submit-url-for-indexing",
+   "platform": "google_search_console",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "google_tag_manager-create-tag",
+   "platform": "google_tag_manager",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "google_tag_manager-get-tag",
+   "platform": "google_tag_manager",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_tag_manager-get-tags",
+   "platform": "google_tag_manager",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_tag_manager-list-account-id-options",
+   "platform": "google_tag_manager",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "google_tag_manager-update-tag",
+   "platform": "google_tag_manager",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "google_tag_manager-update-variable",
+   "platform": "google_tag_manager",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "help_user_upload",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "infer_business_profile",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "launch_chatgpt_ad",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "link_merchant_center",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_ad_groups",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_brands",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_budget_rule_campaigns",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_budget_rules",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_campaigns",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_keywords",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_negative_keywords",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_portfolios",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_product_ads",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_profiles",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sb_ad_groups",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sb_ads",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sb_creatives",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sb_keywords",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sb_targets",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sb_themes",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sd_ad_groups",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sd_ads",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sd_campaigns",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sd_creatives",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_sd_targets",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_amazon_targets",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_call_assets",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_campaign_extensions",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_campaigns",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_accounts",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_ad_groups",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_ads",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_campaigns",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_conversion_events",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_custom_audience_operations",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_custom_audiences",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_event_settings",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_chatgpt_pixels",
+   "platform": "chatgpt_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_connected_accounts",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "list_conversion_actions",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_ad_groups",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_brand_landing_pages",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_brands",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_campaigns",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_creatives",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_folders",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_geo_locations",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_items",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_itemset_associations",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_itemsets",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_keywords",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_targeting",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_display_taxonomies",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_google_languages",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_labels",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_linkedin_campaign_groups",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_linkedin_campaigns",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_linkedin_conversions",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_linkedin_creatives",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_ad_sets",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_ads",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_campaigns",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_catalogs",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_custom_audiences",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_instagram_accounts",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_lead_forms",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_pages",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_pixels",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_product_sets",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_products",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_meta_promotable_apps",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_accounts",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_ad_extensions",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_ad_group_criterions",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_ad_groups",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_ads",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_asset_groups",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_audiences",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_bid_strategies",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_budgets",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_campaign_criterions",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_campaigns",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_conversion_goals",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_keywords",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_label_associations",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_labels",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_negative_keyword_lists",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_negative_keywords",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_microsoft_uet_tags",
+   "platform": "microsoft_advertising",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_monitors",
+   "platform": "monitoring",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_negative_keyword_lists",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_pmax_asset_group_assets",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_pmax_asset_group_images",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_scheduled_tasks",
+   "platform": "monitoring",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_ad_groups",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_ad_videos",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_ads",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_campaigns",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_custom_audiences",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_identities",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_lead_pages",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_pixels",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_tiktok_saved_audiences",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_ad_group_media",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_ad_groups",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_ad_items",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_advertisers",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_campaigns",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_keywords",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_media",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_negative_keywords",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_placement_multipliers",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_placements",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "list_walmart_platform_multipliers",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "manage_microsoft_negative_keyword_list_items",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "merge_chatgpt_custom_audiences",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "optimize_amazon_budget",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "optimize_budget_allocation",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "optimize_linkedin_budget",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "optimize_meta_budget",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "optimize_meta_placements",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "optimize_tiktok_budget",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_amazon_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_chatgpt_ad",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_chatgpt_ad_group",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_chatgpt_campaign",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_linkedin_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_linkedin_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_meta_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_scheduled_task",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "pause_tiktok_ad",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_tiktok_ad_group",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "pause_tiktok_campaign",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "preview_amazon_sd_creative",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "reactivate_linkedin_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_app_ad_asset",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_asset_group_listing_filter",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_call_assets",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_callouts",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "remove_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_campaign_label",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "remove_campaign_proximity",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_chatgpt_custom_audience_members",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_display_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_display_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_display_criteria",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_keywords",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_negative_keywords",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_negative_keywords_from_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_negative_keywords_from_list",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_pmax_asset_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_pmax_asset_group_asset",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_pmax_asset_group_image",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "remove_pmax_audience_signal",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_pmax_search_themes",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "remove_product_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "remove_sitelinks",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "remove_structured_snippets",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "rename_walmart_video",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "replace_chatgpt_custom_audience_members",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "replace_demandgen_audiences",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "research_business_for_linkedin_targeting",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "research_keywords",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "resolve_google_locations",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "resume_ad",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_ad_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_amazon_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_chatgpt_ad",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_chatgpt_ad_group",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_chatgpt_campaign",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_chatgpt_custom_audience_operation",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "resume_linkedin_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_linkedin_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_meta_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_scheduled_task",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_tiktok_ad",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_tiktok_ad_group",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "resume_tiktok_campaign",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "run_watch_now",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "save_business_profile",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "schedule_brief",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "search_amazon_assets",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "search_audiences",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "search_linkedin_campaign_groups",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "search_linkedin_targeting",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "search_meta_targeting",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "search_tiktok_targeting",
+   "platform": "tiktok_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "select_google_campaign_type",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "select_linkedin_campaign_type",
+   "platform": "linkedin_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "send_chatgpt_conversion_event",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "set_ad_group_device_bid_modifiers",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "set_amazon_sp_auto_video_optout",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "set_amazon_sp_video_state",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "set_call_asset_status",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "set_campaign_ad_schedule",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "set_campaign_device_bid_modifiers",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "set_microsoft_label_associations",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "set_microsoft_negative_keywords",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "set_walmart_placement_multipliers",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "set_walmart_placements",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "set_walmart_platform_multipliers",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "setup_linkedin_conversion",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "start_here",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
+   "name": "start_research",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "submit_walmart_brand_asset_review",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "submit_walmart_review",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "suggest_ad_content",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "test_chatgpt_conversion",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "test_monitor",
+   "platform": "monitoring",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "track_amazon_competitor_asin",
+   "platform": "amazon_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "unlink_merchant_center",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_ad_content",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_ad_descriptions",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_ad_group_demographics",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_ad_group_settings",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_ad_headlines",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_amazon_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_budget_rule",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_portfolio",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_product_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sb_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sb_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sb_creative",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_amazon_sb_keywords",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sb_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sb_themes",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sd_ad_groups",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sd_ads",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sd_campaigns",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_sd_creative",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_amazon_sd_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_amazon_targets",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_bid_strategy",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_campaign",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_campaign_dates",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_campaign_frequency_caps",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_chatgpt_ad",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_chatgpt_ad_group",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_chatgpt_campaign",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_conversion_action",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_demandgen_channel_controls",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_display_ad_creative",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_display_ad_group",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_display_campaign",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_display_campaign_schedule",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_display_demographics",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_display_frequency_caps",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_display_itemset",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_extension_asset",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_keyword",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_linkedin_campaign",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_linkedin_campaign_budget",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_linkedin_campaign_group",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_linkedin_campaign_schedule",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_linkedin_campaign_targeting",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_linkedin_creative",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_location_targeting",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_meta_ad",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_meta_ad_set",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_meta_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_meta_catalog_ad",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_meta_catalog_ad_set",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_meta_catalog_campaign",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_ad_extensions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_microsoft_ad_group_criterions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_ad_groups",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_ads",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_asset_groups",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_audiences",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_microsoft_bid_strategies",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_budgets",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_campaign",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_campaign_criterions",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_conversion_goals",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_microsoft_keywords",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_microsoft_labels",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_microsoft_uet_tags",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_pmax_asset_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_pmax_audience_signal",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_product_group",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_tiktok_ad_group",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_tiktok_campaign",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_walmart_ad_group",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_walmart_ad_item",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_walmart_brand_asset",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "update_walmart_campaign",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_walmart_keyword",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "update_walmart_negative_keyword",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
+   "name": "upload_amazon_asset",
+   "platform": "amazon_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "upload_chatgpt_creative",
+   "platform": "chatgpt_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "upload_tiktok_images",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "upload_walmart_video",
+   "platform": "walmart_connect",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "validate_and_prepare_assets",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "validate_and_prepare_linkedin_assets",
+   "platform": "linkedin_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "validate_and_prepare_meta_assets",
+   "platform": "meta_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "validate_and_prepare_microsoft_assets",
+   "platform": "microsoft_advertising",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "validate_and_prepare_tiktok_assets",
+   "platform": "tiktok_ads",
+   "access": "write",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "validate_catalog_readiness",
+   "platform": "meta_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "validate_video",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "walmart_item_search",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "walmart_keyword_analytics",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "walmart_keyword_suggestions",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
+   "name": "walmart_stats",
+   "platform": "walmart_connect",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  }
+ ],
+ "parameter_names": [
+  "accent_color",
+  "account",
+  "accountId",
+  "account_id",
+  "account_ids",
+  "action",
+  "action_source",
+  "actions",
+  "ad",
+  "ad_account_id",
+  "ad_extension_id",
+  "ad_extension_ids",
+  "ad_format",
+  "ad_group_id",
+  "ad_group_ids",
+  "ad_group_media_id",
+  "ad_group_name",
+  "ad_groups",
+  "ad_id",
+  "ad_ids",
+  "ad_items",
+  "ad_name",
+  "ad_product",
+  "ad_program_type",
+  "ad_rotation_mode",
+  "ad_set_id",
+  "ad_set_name",
+  "ad_text",
+  "ad_type",
+  "ad_types",
+  "add_age_ranges",
+  "add_buyer_groups",
+  "add_company_sizes",
+  "add_degrees",
+  "add_employers",
+  "add_fields_of_study",
+  "add_followed_companies",
+  "add_genders",
+  "add_industries",
+  "add_interests",
+  "add_job_functions",
+  "add_job_titles",
+  "add_locations",
+  "add_member_behaviors",
+  "add_member_groups",
+  "add_schools",
+  "add_seniorities",
+  "add_skills",
+  "add_years_of_experience",
+  "additional_video_ids",
+  "adgroup_id",
+  "adgroup_name",
+  "ads",
+  "adset_schedule",
+  "advancedDimensionFilters",
+  "advantage_audience",
+  "advantage_plus_creative",
+  "advertiser_id",
+  "affinity_audience_ids",
+  "affinity_audiences",
+  "after",
+  "age_groups",
+  "age_max",
+  "age_min",
+  "age_ranges",
+  "aggregationType",
+  "aggregation_level",
+  "ai_max_enabled",
+  "ai_search_setting",
+  "alert_destination",
+  "alert_id",
+  "allow_flexible_color",
+  "always_use_default_value",
+  "amount",
+  "analysis_type",
+  "android_advertising_id",
+  "app_campaign_type",
+  "app_event_type",
+  "app_id",
+  "app_promotion_type",
+  "app_setting",
+  "app_store",
+  "app_store_url",
+  "asin",
+  "asins",
+  "asset_bundle_id",
+  "asset_group",
+  "asset_group_asset_resource_name",
+  "asset_group_id",
+  "asset_group_ids",
+  "asset_groups",
+  "asset_id",
+  "asset_ids",
+  "asset_name",
+  "asset_resource_name",
+  "asset_sub_type",
+  "asset_type",
+  "asset_types",
+  "asset_url",
+  "associate_to",
+  "associated_brands",
+  "association_type",
+  "associations",
+  "attribution_model",
+  "attribution_spec",
+  "attribution_window",
+  "attribution_window_days",
+  "audience_ads_bid_adjustment",
+  "audience_bid_adjustments",
+  "audience_config",
+  "audience_id",
+  "audience_ids",
+  "audience_name",
+  "audience_resource_name",
+  "audience_rule",
+  "audience_segments",
+  "audience_signals",
+  "audience_targeting_mode",
+  "audience_type",
+  "audiences",
+  "auto_copy_creative",
+  "auto_targeting_enabled",
+  "auto_truncate",
+  "automatic_advanced_matching_enabled",
+  "background_color",
+  "before",
+  "behaviors",
+  "bid",
+  "bid_adjustments",
+  "bid_amount",
+  "bid_display_mode",
+  "bid_micros",
+  "bid_optimization",
+  "bid_optimization_strategy",
+  "bid_price",
+  "bid_strategies",
+  "bid_strategy",
+  "bid_strategy_id",
+  "bid_strategy_ids",
+  "bid_type",
+  "bidding_goal_type",
+  "bidding_scheme",
+  "bidding_strategy",
+  "bidding_type",
+  "billing_event",
+  "billing_event_type",
+  "blocked_pangle_app_ids",
+  "body",
+  "brand_asset_id",
+  "brand_asset_ids",
+  "brand_asset_name",
+  "brand_assets",
+  "brand_entity_id",
+  "brand_filter",
+  "brand_guidelines_enabled",
+  "brand_logo",
+  "brand_name",
+  "brand_safety_partner",
+  "brand_safety_postbid_partner",
+  "brand_safety_type",
+  "brand_safety_vast_url",
+  "brand_type_filter",
+  "brands",
+  "breakdown",
+  "breakdown_type",
+  "breakdown_types",
+  "budget",
+  "budget_amount",
+  "budget_daily",
+  "budget_id",
+  "budget_ids",
+  "budget_lifetime",
+  "budget_micros",
+  "budget_mode",
+  "budget_optimize_on",
+  "budget_rule_id",
+  "budget_rule_ids",
+  "budget_type",
+  "budgets",
+  "business_description",
+  "business_name",
+  "business_size",
+  "business_type",
+  "business_vertical",
+  "buyer_groups",
+  "call_conversion_action",
+  "call_to_action",
+  "callouts",
+  "campaign_budget_optimization",
+  "campaign_group_id",
+  "campaign_group_name",
+  "campaign_id",
+  "campaign_ids",
+  "campaign_name",
+  "campaign_name_contains",
+  "campaign_objective",
+  "campaign_options",
+  "campaign_priority",
+  "campaign_type",
+  "campaign_types",
+  "campaigns",
+  "card_id",
+  "card_type",
+  "cards",
+  "carrier_ids",
+  "catalog_id",
+  "category",
+  "category_node_name",
+  "changes",
+  "channels",
+  "charged_only",
+  "cities",
+  "clear_targeting",
+  "click_through_lookback_window_days",
+  "click_tracking_url",
+  "click_url",
+  "comment_disabled",
+  "company_sizes",
+  "comparison_period_end",
+  "comparison_period_start",
+  "competitor_asins",
+  "competitor_domains",
+  "competitors",
+  "confirm",
+  "confirm_all_links",
+  "confirm_all_locations",
+  "consecutive_days",
+  "consentSettings",
+  "containerId",
+  "contents",
+  "context",
+  "context_hints",
+  "contextual_tag_ids",
+  "conversion_action_id",
+  "conversion_bid_price",
+  "conversion_event_setting_ids",
+  "conversion_goals",
+  "conversion_id",
+  "copy_creatives",
+  "cost_type",
+  "count",
+  "countingMethod",
+  "counting_type",
+  "countries",
+  "country_code",
+  "country_codes",
+  "cover_image_url",
+  "cpc_bid",
+  "cpc_bid_ceiling",
+  "cpc_bid_ceiling_micros",
+  "cpc_bid_floor_micros",
+  "cpc_bid_micros",
+  "cpm_bid",
+  "cpm_bid_micros",
+  "creative",
+  "creative_authorized",
+  "creative_id",
+  "creative_ids",
+  "creative_material_mode",
+  "creative_name",
+  "creative_type",
+  "criterion_id",
+  "criterion_ids",
+  "criterion_resource_names",
+  "criterion_type",
+  "criterions",
+  "ctr_decline_threshold",
+  "currency",
+  "currencyCode",
+  "currency_code",
+  "currentEndDate",
+  "currentStartDate",
+  "cursor",
+  "custom_audience_bid_multipliers",
+  "custom_audience_ids",
+  "custom_audiences",
+  "custom_conversion_id",
+  "custom_event_name",
+  "custom_image_only",
+  "customer_id",
+  "daily_budget",
+  "daily_min_spend_target",
+  "daily_spend_cap",
+  "dark_post_status",
+  "dataState",
+  "date_preset",
+  "date_range",
+  "dayparting",
+  "days_of_week",
+  "deep_bid_type",
+  "deep_cpa_bid",
+  "deep_link_url_android",
+  "deep_link_url_ios",
+  "deeplink",
+  "deeplink_type",
+  "default_bid",
+  "degrees",
+  "delivery_destination",
+  "delivery_method",
+  "delivery_speed",
+  "demographics",
+  "depth",
+  "description",
+  "descriptions",
+  "destination_type",
+  "detach",
+  "device_model_ids",
+  "device_price_ranges",
+  "devices",
+  "dimensionFilter",
+  "dimension_type",
+  "dimensions",
+  "disable_product_feed",
+  "disabled_creative_features",
+  "disclaimer_clickable_texts",
+  "disclaimer_text",
+  "disclaimer_type",
+  "discover",
+  "display",
+  "displayName",
+  "display_keywords",
+  "display_link",
+  "display_name",
+  "domain_code",
+  "dry_run",
+  "dsa_beneficiary",
+  "dsa_payor",
+  "dsa_setting",
+  "education_majors",
+  "education_schools",
+  "effective_status",
+  "emails",
+  "emails_sha256",
+  "employers",
+  "enable_local",
+  "end",
+  "endDate",
+  "end_before",
+  "end_date",
+  "end_time",
+  "enhanced_cpc",
+  "entities",
+  "entity_id",
+  "entity_ids",
+  "entity_type",
+  "eventName",
+  "event_id",
+  "event_type",
+  "exclude",
+  "exclude_custom_audience_ids",
+  "exclude_events",
+  "exclude_location_ids",
+  "exclude_location_query",
+  "excluded_audience_ids",
+  "excluded_custom_actions",
+  "excluded_custom_audiences",
+  "excluded_locations_to_add",
+  "excluded_pangle_audience_package_ids",
+  "existing_image_hash",
+  "existing_image_ids",
+  "existing_images",
+  "existing_logo_images",
+  "existing_marketing_images",
+  "existing_square_logo_images",
+  "existing_square_marketing_images",
+  "existing_video_id",
+  "expected_revision",
+  "extension_ids",
+  "extension_types",
+  "extensions",
+  "external_ids",
+  "facebook_page_id",
+  "facebook_positions",
+  "facebook_post_id",
+  "facebook_post_url",
+  "facet_type",
+  "fallback_type",
+  "feed_label",
+  "field_type",
+  "field_types",
+  "fields",
+  "fields_of_study",
+  "file_id",
+  "file_size",
+  "filename",
+  "filter",
+  "filterDimension",
+  "filterOperator",
+  "filterValue",
+  "filter_id",
+  "filters",
+  "final_mobile_urls",
+  "final_url",
+  "final_url_suffix",
+  "final_urls",
+  "first_names",
+  "followed_companies",
+  "force",
+  "force_refresh",
+  "force_save",
+  "form_id",
+  "formatValue",
+  "format_setting",
+  "frequency",
+  "frequency_caps",
+  "frequency_control_specs",
+  "frequency_schedule",
+  "frequency_threshold",
+  "frequency_threshold_cold",
+  "frequency_threshold_retargeting",
+  "gender",
+  "genders",
+  "geographic_focus",
+  "gmail",
+  "goal",
+  "goal_types",
+  "grade_top_n",
+  "group_ids",
+  "group_view",
+  "groups",
+  "headline",
+  "headline_text",
+  "headlines",
+  "hotel_setting",
+  "household_income",
+  "ideal_customer_description",
+  "identifier_resolution",
+  "identifier_type",
+  "identifiers",
+  "identity_id",
+  "identity_type",
+  "ids",
+  "image_asset",
+  "image_hash",
+  "image_ids",
+  "image_url",
+  "image_urls",
+  "image_urn",
+  "images",
+  "impression_share_location",
+  "impression_share_target_percent",
+  "impression_tracking_url",
+  "in_market_audience_ids",
+  "in_market_audiences",
+  "include",
+  "includeFullResult",
+  "include_ancestor",
+  "include_bid_guidance",
+  "include_campaigns",
+  "include_comprehensive",
+  "include_creative_analysis",
+  "include_demographic_breakdown",
+  "include_events",
+  "include_fatigue",
+  "include_hierarchy",
+  "include_in_conversions_metric",
+  "include_items",
+  "include_placements",
+  "include_recommendations",
+  "include_removed",
+  "include_saturation",
+  "include_stats",
+  "include_trends",
+  "include_video_metrics",
+  "included_custom_actions",
+  "included_pangle_audience_package_ids",
+  "includes",
+  "income_ranges",
+  "increase_percent",
+  "index",
+  "industries",
+  "industryCategory",
+  "inspectionUrls",
+  "instagram_account_id",
+  "instagram_media_id",
+  "instagram_positions",
+  "instagram_post_url",
+  "interest_category_ids",
+  "interest_keyword_ids",
+  "interest_keywords",
+  "interests",
+  "introductory_text",
+  "ip_address",
+  "is_adset_budget_sharing_enabled",
+  "is_auto",
+  "is_dynamic_creative",
+  "is_hfss",
+  "item_duet_status",
+  "item_id",
+  "item_ids",
+  "item_stitch_status",
+  "items",
+  "itemsets",
+  "job_functions",
+  "job_id",
+  "job_titles",
+  "key_benefits",
+  "keyword",
+  "keyword_id",
+  "keyword_ids",
+  "keyword_text",
+  "keywords",
+  "label_id",
+  "label_ids",
+  "labels",
+  "landing_page_type",
+  "landing_page_url",
+  "language",
+  "languageCode",
+  "language_codes",
+  "languages",
+  "last_names",
+  "lead_form_id",
+  "lead_statuses",
+  "lead_types",
+  "level",
+  "level_range",
+  "life_events",
+  "lifetime_budget",
+  "lifetime_min_spend_target",
+  "lifetime_spend_cap",
+  "limit",
+  "list_id",
+  "list_ids",
+  "liveOnly",
+  "locale",
+  "locale_country",
+  "locale_language",
+  "location_id",
+  "location_ids",
+  "location_query",
+  "location_types",
+  "locations",
+  "locations_to_add",
+  "locations_to_remove",
+  "logo_asset_id",
+  "logo_images",
+  "logos_landscape",
+  "logos_square",
+  "long_headline",
+  "long_headlines",
+  "lookback_days",
+  "lookback_period",
+  "main_color",
+  "managed_placements",
+  "marketing_images",
+  "marketing_images_landscape",
+  "marketing_images_portrait",
+  "marketing_images_square",
+  "marketplace",
+  "marketplace_id",
+  "match_type",
+  "max_acos",
+  "max_bid",
+  "max_bid_micros",
+  "max_change_percentage",
+  "max_cpa",
+  "max_cpm_bid_micros",
+  "max_creatives",
+  "max_keywords",
+  "max_pages",
+  "max_recommendations",
+  "max_results",
+  "max_roas",
+  "max_spend",
+  "max_suggestions",
+  "max_suggestions_per_query",
+  "media",
+  "media_id",
+  "media_name",
+  "media_type",
+  "media_types",
+  "media_upload_request_id",
+  "member_behaviors",
+  "member_groups",
+  "merchant_center_id",
+  "merchant_id",
+  "metric",
+  "metrics",
+  "mimetype",
+  "min_acos",
+  "min_clicks",
+  "min_conversions",
+  "min_cost",
+  "min_cpa",
+  "min_daily_budget",
+  "min_impressions",
+  "min_label_severity",
+  "min_roas",
+  "min_sales",
+  "min_spend",
+  "mode",
+  "moderation_status_filter",
+  "monitoringMetadata",
+  "multi_advertiser",
+  "multi_share_optimized",
+  "multimedia_ads_bid_adjustment",
+  "multiplier",
+  "multipliers",
+  "my_asin",
+  "name",
+  "name_contains",
+  "negative_geo_target_type",
+  "negative_keywords",
+  "negative_match_type",
+  "network_settings",
+  "network_types",
+  "new_name",
+  "next_day_retention",
+  "next_token",
+  "notes",
+  "notificationType",
+  "notify_destination",
+  "notify_method",
+  "num_product_ads",
+  "objective",
+  "objective_type",
+  "offline_conversions",
+  "offset",
+  "on_amazon",
+  "only_targetable",
+  "operating_system",
+  "operating_systems",
+  "operation_id",
+  "operations",
+  "operator",
+  "opt_out",
+  "optimization_event",
+  "optimization_goal",
+  "optimization_level",
+  "optimize_for_reels",
+  "optimize_text",
+  "order_by",
+  "order_id",
+  "organic_threshold",
+  "organization_id",
+  "os_filter",
+  "pacing",
+  "pacing_type",
+  "page",
+  "page_id",
+  "page_size",
+  "pain_points",
+  "parameter",
+  "parent",
+  "parent_criterion_id",
+  "parent_entity_id",
+  "parent_filter_id",
+  "partial",
+  "path1",
+  "path2",
+  "performance",
+  "performance_max_setting",
+  "period_end",
+  "period_start",
+  "permanent",
+  "phone_number",
+  "phone_numbers_sha256",
+  "phones",
+  "pixel_event_name",
+  "pixel_id",
+  "placement",
+  "placement_adjustments",
+  "placement_sets",
+  "placement_specific_videos",
+  "placement_type",
+  "placements",
+  "plan_id",
+  "platform",
+  "platform_type",
+  "platforms",
+  "portfolio_id",
+  "portfolios",
+  "portrait_marketing_images",
+  "positive_geo_target_type",
+  "postal_codes",
+  "previousEndDate",
+  "previousStartDate",
+  "price_prefix",
+  "primary_for_goal",
+  "primary_goal",
+  "primary_text",
+  "primary_texts",
+  "product_ads",
+  "product_catalog_id",
+  "product_id",
+  "product_set_id",
+  "product_targets",
+  "profile_id",
+  "promo_text",
+  "promoted_brand",
+  "promotion_type",
+  "promotional_music_disabled",
+  "proof_points",
+  "property",
+  "proximities",
+  "publisher_platforms",
+  "purchase_intention_keyword_ids",
+  "queries",
+  "query",
+  "query_string_template",
+  "raw_data",
+  "recommendation_type",
+  "rect_custom_image",
+  "recurrence_type",
+  "region",
+  "regional_regulated_categories",
+  "regional_regulation_identities",
+  "regions",
+  "remove_age_ranges",
+  "remove_buyer_groups",
+  "remove_company_sizes",
+  "remove_degrees",
+  "remove_employers",
+  "remove_fields_of_study",
+  "remove_followed_companies",
+  "remove_genders",
+  "remove_industries",
+  "remove_interests",
+  "remove_job_functions",
+  "remove_job_titles",
+  "remove_locations",
+  "remove_member_behaviors",
+  "remove_member_groups",
+  "remove_schools",
+  "remove_seniorities",
+  "remove_skills",
+  "remove_total_budget",
+  "remove_years_of_experience",
+  "replace_all",
+  "report_format",
+  "report_kind",
+  "report_type",
+  "report_type_id",
+  "research_type",
+  "resource_names",
+  "resource_types",
+  "retailer_ids",
+  "retargeting_preset",
+  "retention_days",
+  "review_id",
+  "reviews",
+  "right_column_image_url",
+  "roas_bid",
+  "rollover",
+  "rowLimit",
+  "rule_state",
+  "rule_type",
+  "sb_video_type",
+  "schedule_end_time",
+  "schedule_start_time",
+  "schedule_type",
+  "schedules",
+  "schools",
+  "scope",
+  "scope_id",
+  "search",
+  "searchType",
+  "search_text",
+  "search_themes",
+  "search_type",
+  "seasonality",
+  "secondary_optimization_event",
+  "seed_keywords",
+  "segment",
+  "segments",
+  "seniorities",
+  "settings",
+  "shared_set_id",
+  "shopping_setting",
+  "signal_id",
+  "signal_resource_name",
+  "simulate",
+  "siteUrl",
+  "sitelinks",
+  "sitemapIndex",
+  "sitemapUrl",
+  "size",
+  "skills",
+  "skip_learning_phase",
+  "sku",
+  "skus",
+  "snippets",
+  "sort",
+  "sortBy",
+  "sort_by",
+  "sort_dir",
+  "sort_order",
+  "source_campaign_id",
+  "source_id",
+  "source_url",
+  "sources",
+  "special_ad_categories",
+  "special_ad_category_country",
+  "spend_cap",
+  "spending_power",
+  "square_custom_image",
+  "square_logo_images",
+  "square_marketing_images",
+  "start",
+  "startDate",
+  "startRow",
+  "start_after",
+  "start_date",
+  "start_date_time",
+  "start_time",
+  "started_after",
+  "started_before",
+  "state",
+  "state_filter",
+  "statistic_type",
+  "stats_to_include",
+  "status",
+  "status_filter",
+  "stop_time",
+  "store_pages",
+  "story_image_url",
+  "strategy",
+  "subdomainFilter",
+  "tactic",
+  "tagId",
+  "tag_id",
+  "target_age_groups",
+  "target_audience",
+  "target_content_network",
+  "target_cpa",
+  "target_cpa_micros",
+  "target_domain",
+  "target_gender",
+  "target_google_tv_network",
+  "target_ids",
+  "target_languages",
+  "target_location",
+  "target_locations",
+  "target_partner_search_network",
+  "target_roas",
+  "target_search_network",
+  "target_url",
+  "target_youtube",
+  "targeting",
+  "targeting_expansion",
+  "targeting_expressions",
+  "targeting_format",
+  "targeting_type",
+  "targets",
+  "task_id",
+  "task_type",
+  "test",
+  "text",
+  "text_description",
+  "text_headline",
+  "themes",
+  "themes_to_remove",
+  "threshold",
+  "thumbnail_url",
+  "tiktok_item_id",
+  "time",
+  "timeZone",
+  "time_window",
+  "time_zone",
+  "timezone",
+  "title",
+  "tone",
+  "tool_name",
+  "tool_names",
+  "topics",
+  "total_budget",
+  "tracking_pixel_id",
+  "tracking_url_template",
+  "type",
+  "type_filter",
+  "uet_tags",
+  "update_audience_bid_adjustment",
+  "url",
+  "url_custom_parameters",
+  "url_expansion_opt_out",
+  "url_tags",
+  "user_agent",
+  "user_list_ids",
+  "user_lists",
+  "user_os",
+  "validate_only",
+  "value",
+  "value_proposition",
+  "variableId",
+  "vast_moat_enabled",
+  "version_id_filter",
+  "vertical_video_strategy",
+  "video_download_disabled",
+  "video_id",
+  "video_url",
+  "video_url_or_id",
+  "video_urn",
+  "video_view_tracking_url",
+  "videos",
+  "viewId",
+  "view_through_lookback_window_days",
+  "viewability_postbid_partner",
+  "viewability_vast_url",
+  "weak_threshold",
+  "website_url",
+  "whatsapp_ice_breakers",
+  "whatsapp_phone_number",
+  "whatsapp_phone_number_id",
+  "whatsapp_welcome_message",
+  "work_employers",
+  "workspaceId",
+  "years_of_experience",
+  "youtube_in_feed",
+  "youtube_in_stream",
+  "youtube_shorts",
+  "youtube_video_id",
+  "youtube_video_ids",
+  "zero_conversions",
+  "zero_conversions_only",
+  "zero_sales"
+ ]
+}

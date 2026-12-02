@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "name": "Adspirer",
+  "category": "Business & customer relationship management (CRM)",
+  "connection_type": "MCP server",
+  "mcp_endpoint": "https://mcp.adspirer.com/ads-gemini",
+  "authorization": "user-delegated, OAuth 2.1 with PKCE and dynamic client registration",
+  "description": "Report on and manage your Google, Meta, TikTok, LinkedIn, Microsoft, Amazon and Walmart ad campaigns from your own connected ad accounts.",
+  "capabilities": [
+    "Report spend, clicks, conversions, CPA and ROAS by campaign and platform for any date range",
+    "Find search terms, keywords and audiences that spend without converting, with a fix for each",
+    "Create campaigns and change budgets, bids and keywords in the ad accounts you connect",
+    "Audit conversion tracking and find where the path from ad click to sale breaks",
+    "Read Google Analytics 4, Search Console and Tag Manager data alongside ad results",
+    "Research keywords and a competitor's public ads by website domain"
+  ],
+  "example_prompts": [
+    "@Adspirer how did my Google and Meta campaigns perform over the last 30 days?",
+    "@Adspirer find search terms that spent money without converting last month",
+    "Ask Adspirer whether my conversion tracking is set up correctly on every platform",
+    "@Adspirer research keywords for my product and suggest a Google Search campaign"
+  ],
+  "terms_of_service_url": "https://www.adspirer.com/terms",
+  "privacy_policy_url": "https://www.adspirer.com/privacy",
+  "website_url": "https://www.adspirer.com",
+  "icon": "assets/icon-512.png",
+  "consent_logo": "assets/logo.svg",
+  "domain_verification_path": "/.well-known/google-connected-apps"
+}
