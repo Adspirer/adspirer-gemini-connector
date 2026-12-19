@@ -29,6 +29,7 @@ Try each prompt. Every answer comes from the test account's own connected data.
 | `@Adspirer find search terms that spent money without converting last month` | A list of search terms with their spend and zero conversions, and a suggested fix for each. |
 | `Ask Adspirer whether my conversion tracking is set up correctly` | A health check of conversion tracking per connected platform, with any gaps listed. |
 | `@Adspirer how many tool calls do I have left this month?` | The plan's usage and its reset date, from `get_usage_status`. |
+| `@Adspirer what is the status of my reports to Adspirer?` | The test account's own reports and their status, from `my_adspirer_issues` (an empty list if it has filed none). |
 
 If a platform has no activity in the requested period, the app says which dates it checked rather
 than reporting zero.

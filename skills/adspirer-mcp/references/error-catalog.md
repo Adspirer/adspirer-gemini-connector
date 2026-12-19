@@ -105,3 +105,11 @@ Tell the user they've reached their limit for this period and when it resets. Do
 it, do not switch to another tool to get the same data, and never fabricate the numbers.
 `get_tool_schema`, `get_usage_status`, `get_connections_status`, `list_connected_accounts`, and
 `start_here` remain free.
+
+## Not in this catalog
+
+**An error you cannot explain, or one that keeps coming back**
+Tell the user what failed, with the exact error text. Offer to report it to the Adspirer team with
+`report_issue_to_adspirer`, and file only after they say yes. Put the error text, the tool names,
+and what they were trying to do into the report. Give them the `ADS-...` reference it returns;
+`my_adspirer_issues` shows its status later. Never promise a fix date.

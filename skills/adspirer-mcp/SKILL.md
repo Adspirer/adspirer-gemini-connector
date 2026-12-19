@@ -1,6 +1,6 @@
 ---
 name: adspirer-mcp
-description: How to call the Adspirer Ads connector correctly — it exposes every ad operation as its own top-level tool (no routers, no two-step). Covers get_tool_schema as the way to read a tool's exact parameters before calling it, per-platform account IDs, quota rules, and the budget unit (every platform takes the account's own currency as a decimal — never cents). Load this before making any Adspirer tool call.
+description: How to call the Adspirer Ads connector correctly — it exposes every ad operation as its own top-level tool (no routers, no two-step). Covers get_tool_schema as the way to read a tool's exact parameters before calling it, per-platform account IDs, quota rules, and the budget unit (every platform takes the account's own currency as a decimal — never cents), and reporting a problem or idea to the Adspirer team (report_issue_to_adspirer, my_adspirer_issues). Load this before making any Adspirer tool call.
 ---
 
 # Calling the Adspirer Ads connector
@@ -41,6 +41,8 @@ A few tools are platform-neutral and the ones to reach for first:
 | `audit_conversion_tracking` | Conversion-tracking health across platforms. |
 | `diagnose_funnel` | "Why aren't my ads selling?" Checks the funnel in order, stops at the first broken step. |
 | `competitor_ads_research` | A competitor's live ads, by website domain (ask for the domain; never guess it). |
+| `report_issue_to_adspirer` | Report a problem, feedback, or a proposal to the Adspirer team. Free. |
+| `my_adspirer_issues` | The user's own reports to Adspirer and their status. Free. |
 
 ## get_tool_schema — the one habit that keeps calls correct
 
@@ -119,7 +121,8 @@ Use `get_connections_status` or `list_connected_accounts` to see what is connect
 Most tool calls count toward the user's monthly allowance of tool calls.
 
 **Free, call these as much as you need:** `get_tool_schema`, `start_here`,
-`get_connections_status`, `list_connected_accounts`, and `get_usage_status`.
+`get_connections_status`, `list_connected_accounts`, `get_usage_status`, `report_issue_to_adspirer`,
+and `my_adspirer_issues`.
 
 Because reading a schema is free, there is never a reason to guess a tool name or a parameter to
 save calls.
@@ -135,8 +138,65 @@ before the user connects that service. Calling one that isn't connected
 returns a message asking the user to connect it. Relay that and point them at
 `https://adspirer.ai/connections`; don't treat it as an error to retry.
 
+## Report a problem or idea to Adspirer
+
+Two platform-neutral tools let the user reach the Adspirer team without leaving the chat. Both are
+free.
+
+| Tool | What it does |
+|---|---|
+| `report_issue_to_adspirer` | Files a problem, feedback, or a proposal with the Adspirer team. Returns a reference: ADS- followed by 26 characters. |
+| `my_adspirer_issues` | With no arguments: the user's reports and their status, 20 at a time (`page` for more). With `reference` set to an ADS-... reference: that report's detail, its status history, and notes from the Adspirer team. |
+
+**When to use them:**
+
+- A tool keeps failing, or keeps returning results that are clearly wrong.
+- The user wants a feature, or has feedback about Adspirer.
+- The user asks "what happened to my report?" or mentions an ADS-... reference: call
+  `my_adspirer_issues`.
+- After an error you cannot explain, **offer** to file a report. Ask first. Never file one
+  silently, and never file one the user said no to.
+
+**Filing a report.** `kind` (problem, feedback, or proposal), `title` (one line, up to 120
+characters), and `summary` are required. Then fill in every field you can from the conversation, so
+the team does not have to come back with questions:
+
+| Field | What goes in it |
+|---|---|
+| `trying_to_do` | What the user was trying to do |
+| `what_happened` | What actually happened |
+| `expected` | What the user expected instead |
+| `steps` | Steps to reproduce, if known |
+| `error_text` | The exact error text, copied, not paraphrased |
+| `tool_names` | The Adspirer tools involved (up to 10) |
+| `platform` | google_ads, meta_ads, tiktok_ads, linkedin_ads, amazon_ads, microsoft_ads, walmart_ads, chatgpt_ads, reddit_ads, analytics, or other |
+| `chat_extract` | A short extract of the relevant part of the chat |
+| `related_reference` | The user's earlier ADS-... reference, if this repeats it |
+
+Show the user a short summary of what you will send, then file it. Reports are text only: no files
+or screenshots. If the user describes a screenshot, put what it shows into `what_happened`.
+`report_issue_to_adspirer` is marked as a write, so Gemini may ask the user to approve the call; it
+changes nothing in any ad account.
+
+**After filing.** Give the user the ADS-... reference and tell them they can ask you for its status
+at any time. A related report from the same user is added to their earlier report instead of
+opening a new one. The status reads Received, Investigating, Fix in progress, Planned, Fixed, or
+Closed, and the Adspirer team may add notes the user can read through `my_adspirer_issues`.
+
+**Rules:**
+
+- Never put passwords, API keys or tokens, 2FA codes, or card numbers in a report. Leave out
+  anything the user does not want shared.
+- Never promise a fix or a date. Say the team has the report and the user can check its status.
+- There are daily limits on how many reports an account can file. If a filing is refused, show
+  the message and don't retry it in a loop.
+- The Adspirer account must be fully set up at `https://adspirer.ai` before it can file.
+
 ## When something fails
 
 Read `references/error-catalog.md` for the known error codes and their fixes before retrying
 anything. Retrying an invalid call unchanged will fail the same way — read the error (it usually
 names the field), or `get_tool_schema` the tool, then fix the call.
+
+If a tool keeps failing for a reason the catalog does not explain, tell the user what failed and
+offer to report it with `report_issue_to_adspirer` (see above). File only after they say yes.

@@ -55,6 +55,7 @@ its platform and whether it reads or changes data, taken from the live server.
 | Analytics | Google Analytics 4, Search Console and Tag Manager |
 | Research | Keyword research, search-term mining, and a competitor's public ads by website domain |
 | Automation | Scheduled performance briefs and metric alerts that run on Adspirer's servers |
+| Support | Report a problem or idea to the Adspirer team, and check its status (`report_issue_to_adspirer`, `my_adspirer_issues`) |
 
 Available operations depend on the platforms you connect and on your Adspirer plan.
 

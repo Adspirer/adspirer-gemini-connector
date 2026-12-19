@@ -1,13 +1,13 @@
 {
  "server": "https://mcp.adspirer.com/ads-gemini",
- "source": "tools/list of the live server",
- "generated_on": "2026-12-02",
+ "source": "tools/list of the live server, plus report_issue_to_adspirer and my_adspirer_issues from the server code (being rolled out)",
+ "generated_on": "2026-12-19",
  "totals": {
-  "tools": 738,
-  "read": 347,
-  "write": 391,
-  "destructive": 196,
-  "confirm_required": 225
+  "tools": 743,
+  "read": 349,
+  "write": 394,
+  "destructive": 199,
+  "confirm_required": 227
  },
  "by_platform": {
   "amazon_ads": {
@@ -19,12 +19,12 @@
    "write": 29
   },
   "general": {
-   "read": 8,
-   "write": 1
+   "read": 9,
+   "write": 2
   },
   "google_ads": {
-   "read": 63,
-   "write": 112
+   "read": 64,
+   "write": 114
   },
   "google_analytics": {
    "read": 4,
@@ -2745,6 +2745,14 @@
    "confirm_required": false
   },
   {
+   "name": "get_keyword_performance",
+   "platform": "google_ads",
+   "access": "read",
+   "destructive": false,
+   "open_world": true,
+   "confirm_required": false
+  },
+  {
    "name": "get_linkedin_audience_insights",
    "platform": "linkedin_ads",
    "access": "read",
@@ -4409,6 +4417,14 @@
    "confirm_required": false
   },
   {
+   "name": "my_adspirer_issues",
+   "platform": "general",
+   "access": "read",
+   "destructive": false,
+   "open_world": false,
+   "confirm_required": false
+  },
+  {
    "name": "optimize_amazon_budget",
    "platform": "amazon_ads",
    "access": "read",
@@ -4641,6 +4657,14 @@
    "confirm_required": true
   },
   {
+   "name": "remove_campaign_ad_schedule",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
    "name": "remove_campaign_label",
    "platform": "google_ads",
    "access": "write",
@@ -4793,6 +4817,14 @@
    "confirm_required": false
   },
   {
+   "name": "replace_campaign_ad_schedule",
+   "platform": "google_ads",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": true
+  },
+  {
    "name": "replace_chatgpt_custom_audience_members",
    "platform": "chatgpt_ads",
    "access": "write",
@@ -4807,6 +4839,14 @@
    "destructive": true,
    "open_world": true,
    "confirm_required": true
+  },
+  {
+   "name": "report_issue_to_adspirer",
+   "platform": "general",
+   "access": "write",
+   "destructive": true,
+   "open_world": true,
+   "confirm_required": false
   },
   {
    "name": "research_business_for_linkedin_targeting",
@@ -6031,6 +6071,8 @@
   "affinity_audience_ids",
   "affinity_audiences",
   "after",
+  "after_images",
+  "after_videos",
   "age_groups",
   "age_max",
   "age_min",
@@ -6053,6 +6095,7 @@
   "app_setting",
   "app_store",
   "app_store_url",
+  "apply_to_all_ad_groups",
   "asin",
   "asins",
   "asset_bundle_id",
@@ -6181,6 +6224,7 @@
   "changes",
   "channels",
   "charged_only",
+  "chat_extract",
   "cities",
   "clear_targeting",
   "click_through_lookback_window_days",
@@ -6188,6 +6232,7 @@
   "click_url",
   "comment_disabled",
   "company_sizes",
+  "compare_to",
   "comparison_period_end",
   "comparison_period_start",
   "competitor_asins",
@@ -6196,6 +6241,7 @@
   "confirm",
   "confirm_all_links",
   "confirm_all_locations",
+  "confirm_clear_schedule",
   "consecutive_days",
   "consentSettings",
   "containerId",
@@ -6315,6 +6361,7 @@
   "entity_id",
   "entity_ids",
   "entity_type",
+  "error_text",
   "eventName",
   "event_id",
   "event_type",
@@ -6336,6 +6383,7 @@
   "existing_square_logo_images",
   "existing_square_marketing_images",
   "existing_video_id",
+  "expected",
   "expected_revision",
   "extension_ids",
   "extension_types",
@@ -6403,7 +6451,6 @@
   "identity_type",
   "ids",
   "image_asset",
-  "image_hash",
   "image_ids",
   "image_url",
   "image_urls",
@@ -6427,6 +6474,7 @@
   "include_hierarchy",
   "include_in_conversions_metric",
   "include_items",
+  "include_live_fields",
   "include_placements",
   "include_recommendations",
   "include_removed",
@@ -6434,6 +6482,7 @@
   "include_stats",
   "include_trends",
   "include_video_metrics",
+  "include_zero",
   "included_custom_actions",
   "included_pangle_audience_package_ids",
   "includes",
@@ -6472,6 +6521,7 @@
   "keyword_ids",
   "keyword_text",
   "keywords",
+  "kind",
   "label_id",
   "label_ids",
   "labels",
@@ -6531,6 +6581,7 @@
   "max_creatives",
   "max_keywords",
   "max_pages",
+  "max_quality_score",
   "max_recommendations",
   "max_results",
   "max_roas",
@@ -6675,10 +6726,12 @@
   "recommendation_type",
   "rect_custom_image",
   "recurrence_type",
+  "reference",
   "region",
   "regional_regulated_categories",
   "regional_regulation_identities",
   "regions",
+  "related_reference",
   "remove_age_ranges",
   "remove_buyer_groups",
   "remove_company_sizes",
@@ -6784,11 +6837,13 @@
   "stats_to_include",
   "status",
   "status_filter",
+  "steps",
   "stop_time",
   "store_pages",
   "story_image_url",
   "strategy",
   "subdomainFilter",
+  "summary",
   "tactic",
   "tagId",
   "tag_id",
@@ -6839,6 +6894,7 @@
   "total_budget",
   "tracking_pixel_id",
   "tracking_url_template",
+  "trying_to_do",
   "type",
   "type_filter",
   "uet_tags",
@@ -6871,10 +6927,12 @@
   "viewability_vast_url",
   "weak_threshold",
   "website_url",
+  "what_happened",
   "whatsapp_ice_breakers",
   "whatsapp_phone_number",
   "whatsapp_phone_number_id",
   "whatsapp_welcome_message",
+  "windows",
   "work_employers",
   "workspaceId",
   "years_of_experience",

@@ -62,6 +62,7 @@ promo that ended. Ask rather than assume.
 | Anything specific to one platform's fields, objectives, or limits | `adspirer-google-ads`, `adspirer-meta-ads`, `adspirer-tiktok-ads`, `adspirer-linkedin-ads`, `microsoft-advertising`, `adspirer-amazon-ads`, `adspirer-walmart-ads`, `adspirer-chatgpt-ads` |
 | Know what a plan costs, what's included, how Adspirer works | `adspirer-docs` |
 | Get started, or doesn't know what's possible | call `start_here` (free) |
+| Report a problem, ask for a feature, give feedback, or check on a report | `report_issue_to_adspirer` / `my_adspirer_issues` (free; see `adspirer-mcp`) |
 
 The workflow skills stay platform-agnostic. When one of them needs a platform's field rules, load
 that platform's skill.
