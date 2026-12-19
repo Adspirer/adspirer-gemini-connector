@@ -1,6 +1,6 @@
 {
  "server": "https://mcp.adspirer.com/ads-gemini",
- "source": "tools/list of the live server, plus report_issue_to_adspirer and my_adspirer_issues from the server code (being rolled out)",
+ "source": "tools/list of the live server",
  "generated_on": "2026-12-19",
  "totals": {
   "tools": 743,
